@@ -2,8 +2,8 @@
 
 A full-stack lead management application with a public enquiry form, validation, duplicate and spam protection, a secured admin dashboard, CSV export, a persistent webhook outbox, and a daily IST summary cron job.
 
-- Live: `<paste your Vercel link>`
-- Repo: `<paste your GitHub link>`
+- Live: `https://lead-desk-one-snowy.vercel.app/`
+- Repo: `https://github.com/geetanunakani/LeadDesk`
 
 ## Features
 - Public enquiry form with shared browser and server validation (`lib/validation.js`), including 10-digit Indian mobile number validation (`+91` / `91` / leading `0` normalized).
